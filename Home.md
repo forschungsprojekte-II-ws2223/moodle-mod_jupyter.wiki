@@ -30,13 +30,13 @@ Before approaching the [Moodle plugins directory](https://moodle.org/plugins) an
 ### Bug tracker URL
 
 - [ ] Encourage participation and have a place to report issues, bugs, make feature requests, or suggest other types of improvements.
-- [ ] Both [[Tracker guide|Moodle tracker]] and [https://guides.github.com/features/issues/ Github issues] are common.
+- [ ] Both [[Tracker guide|Moodle tracker]] and [Github issues](https://guides.github.com/features/issues/) are common.
 - [ ] See [[Plugin_contribution#Tracker]] if you want to use the Moodle tracker.
 
 ### Documentation URL
 
 - [ ] Have a place where further documentation of your plugin will be located.
-- [ ] [[Plugin documentation|Moodle docs]] is preferred location, [https://guides.github.com/features/wikis/ Github wikis] or your own website will work, too.
+- [ ] [[Plugin documentation|Moodle docs]] is preferred location, [Github wikis](https://guides.github.com/features/wikis/) or your own website will work, too.
 
 ### Illustrative screenshots
 
@@ -46,7 +46,7 @@ Before approaching the [Moodle plugins directory](https://moodle.org/plugins) an
 ### Licensing
 
 - [ ] All files that implement the interface between the Moodle core and the plugin must be licensed under GNU GPL v3 (or later).
-- [ ] Additional files contained in the plugin ZIP package (such as third party libraries used by the plugin, or included media) may eventually use other license as long as it is [http://www.gnu.org/licenses/license-list.html#GPLCompatibleLicenses GPL compatible]. See [[Plugin files#thirdpartylibs.xml]] for how to do it.
+- [ ] Additional files contained in the plugin ZIP package (such as third party libraries used by the plugin, or included media) may eventually use other license as long as it is [GPL compatible](http://www.gnu.org/licenses/license-list.html#GPLCompatibleLicenses). See [[Plugin files#thirdpartylibs.xml]] for how to do it.
 - [ ] Note that binary files violate GPL unless the source code is also included or available (e.g. Java classes or Flash).
 
 ### Subscription needed
@@ -133,9 +133,9 @@ Before approaching the [Moodle plugins directory](https://moodle.org/plugins) an
 ### Strings 
 
 - [ ] Avoid hard-code texts in the code, always use <tt>get_string()</tt>.
-- [ ] Just the English strings should ship with the plugin. All other translations are supposed to be submitted as contributions at [https://lang.moodle.org https://lang.moodle.org] once your plugin is approved - see [[Translating plugins]].
+- [ ] Just the English strings should ship with the plugin. All other translations are supposed to be submitted as contributions at [https://lang.moodle.org](https://lang.moodle.org) once your plugin is approved - see [[Translating plugins]].
 - [ ] Your code must not rely on trailing and leading whitespace in strings.
-- [ ] The string file must be considered as pure data file with the syntax <tt>$string['id'] = 'value';</tt>. No other PHP syntax such as [http://php.net/manual/en/language.operators.string.php concatenation],  [http://php.net/manual/en/language.types.string.php heredoc and nowdoc] is supported by the tools that we use when processing your strings (even if it may work in Moodle itself).
+- [ ] The string file must be considered as pure data file with the syntax <tt>$string['id'] = 'value';</tt>. No other PHP syntax such as [concatenation](http://php.net/manual/en/language.operators.string.php),  [heredoc and nowdoc](http://php.net/manual/en/language.types.string.php) is supported by the tools that we use when processing your strings (even if it may work in Moodle itself).
 - [ ] The English language pack (lang/en/) in Moodle does not use "Capitalised Titles".
 
 ### Privacy 
