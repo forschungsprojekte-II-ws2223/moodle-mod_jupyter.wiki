@@ -8,7 +8,7 @@ Before approaching the [https://moodle.org/plugins Moodle plugins directory] and
 
 === Plugin descriptions ===
 
-[] Have a meaningful description of your plugin prepared in English.
+[ ] Have a meaningful description of your plugin prepared in English.
 [] You will need a short concise description (just a sentence or two) for the short description field, and another elaborated one for the full description field.
 [] It is encouraged to have the same info at the plugin record page and in its <tt>README</tt> file.
 
