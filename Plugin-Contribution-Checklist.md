@@ -2,7 +2,7 @@ See official [site](https://docs.moodle.org/dev/Plugin_contribution_checklist)
 
 # Plugins development
 
-Before approaching the (Moodle plugins directory)[https://moodle.org/plugins] and submitting your plugin (or a new plugin version), you are encouraged to go through the checklists below and fix eventual issues with your plugin. Doing so will make the reviewer of your plugin happy :-) and may have impact on how long your plugin has to spend in the approval queue before it lands smoothly.
+Before approaching the [Moodle plugins directory](https://moodle.org/plugins) and submitting your plugin (or a new plugin version), you are encouraged to go through the checklists below and fix eventual issues with your plugin. Doing so will make the reviewer of your plugin happy :-) and may have impact on how long your plugin has to spend in the approval queue before it lands smoothly.
 
 ## Meta-data
 
