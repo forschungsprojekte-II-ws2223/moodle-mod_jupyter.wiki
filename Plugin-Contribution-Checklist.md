@@ -1,14 +1,14 @@
 See official [site](https://docs.moodle.org/dev/Plugin_contribution_checklist)
 
-{{Plugins development}}
+**Plugins development**
 
-Before approaching the [https://moodle.org/plugins Moodle plugins directory] and submitting your plugin (or a new plugin version), you are encouraged to go through the checklists below and fix eventual issues with your plugin. Doing so will make the reviewer of your plugin happy :-) and may have impact on how long your plugin has to spend in the approval queue before it lands smoothly.
+Before approaching the (https://moodle.org/plugins Moodle plugins directory)[https://moodle.org/plugins Moodle plugins directory] and submitting your plugin (or a new plugin version), you are encouraged to go through the checklists below and fix eventual issues with your plugin. Doing so will make the reviewer of your plugin happy :-) and may have impact on how long your plugin has to spend in the approval queue before it lands smoothly.
 
 == Meta-data ==
 
 === Plugin descriptions ===
 
-[ ] Have a meaningful description of your plugin prepared in English.
+- [ ] Have a meaningful description of your plugin prepared in English.
 [] You will need a short concise description (just a sentence or two) for the short description field, and another elaborated one for the full description field.
 [] It is encouraged to have the same info at the plugin record page and in its <tt>README</tt> file.
 
