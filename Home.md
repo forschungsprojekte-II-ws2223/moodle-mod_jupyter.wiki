@@ -73,7 +73,7 @@ Before approaching the [Moodle plugins directory](https://moodle.org/plugins) an
 - [x] Test the plugin functionality with full developer debugging enabled.
 - [x] Make sure the code does not throw unexpected PHP warnings, notices or even errors.
 
-### Cross-DB compatibility ===
+### Cross-DB compatibility
 
 - [x] Test the plugin with multiple database engines supported by Moodle.
 - [x] At very least, the plugin is supposed to work with MySQL and PostgreSQL unless reasons are clearly explained in the description and the <tt>README</tt> file (such as the plugin is a wrapper for third-party DB specific utility).
@@ -87,7 +87,7 @@ Before approaching the [Moodle plugins directory](https://moodle.org/plugins) an
 - [x] It's not always possible to achieve "all greens" in automated syntax checks (especially when third party libraries are involved) but you should aim to it.
 - [x] Consistent style helps others to read and understand your code (not only during the approval review).
 
-### English ===
+### English
 
 - [x] Moodle is an international project. To facilitate sharing, reviews of and contributions to your code, all comments, variable names, function names etc. should be in English.
 
