@@ -125,21 +125,23 @@ Before approaching the [Moodle plugins directory](https://moodle.org/plugins) an
 ### Settings storage
 
 - [ ] Check that your settings are stored in the table <tt>config_plugins</tt> and not in the main <tt>config</tt> table.
-```
-We have the settings heading in the main config, should be in plugin config like the rest of the settings. Only setting name needs to be adjusted.
-[moodle-mod_jupyter/settings.php at 25a8e047a8b5aab89e08161f926ffe84e31c85a2 · forschungsprojekte-II-ws2223/moodle-mod_jupyter](https://github.com/forschungsprojekte-II-ws2223/moodle-mod_jupyter/blob/25a8e047a8b5aab89e08161f926ffe84e31c85a2/settings.php#L32)
 
-jupyter_settings_heading //In main config currently
-2mod_jupyter/jupyter_settings_heading //Should be in plugin config
-```
+> We have the settings heading in the main config, should be in plugin config like the rest of the settings. Only setting name needs to be adjusted.  
+
+> [moodle-mod_jupyter/settings.php at 25a8e047a8b5aab89e08161f926ffe84e31c85a2 · forschungsprojekte-II-ws2223/moodle-mod_jupyter](https://github.com/forschungsprojekte-II-ws2223/moodle-mod_jupyter/blob/25a8e047a8b5aab89e08161f926ffe84e31c85a2/settings.php#L32)
+
+> jupyter_settings_heading //In main config currently. 
+
+> 2mod_jupyter/jupyter_settings_heading //Should be in plugin config
+
 - [ ] This helps to avoid <tt>$CFG</tt> bloat and potential collisions.
 - [ ] Use <tt>get_config()</tt> to pull the settings data out of the <tt>config_plugins</tt> table.
 - [x] In the file <tt>settings.php</tt>, the setting names are supposed to be <tt>plugintype_pluginname/settingname</tt> (note the slash) and not <tt>plugintype_pluginname_settingname</tt> or even just <tt>settingname</tt>.
-- [ ] If you eventually need to change the settings yourself, use <tt>set_config()</tt>.
-```
-Same as above, just the explanation.
-If you eventually need to change the settings yourself, use set_config().
-```
+- [x] If you eventually need to change the settings yourself, use <tt>set_config()</tt>.
+
+> Same as above, just the explanation.
+> If you eventually need to change the settings yourself, use set_config().
+
 
 
 ### Strings 
@@ -161,21 +163,21 @@ If you eventually need to change the settings yourself, use set_config().
 - [x] Never trust the user input.
 - [x] Do not access superglobals like <tt>$_REQUEST</tt> directly, use wrappers like <tt>required_param()</tt> with correct type declared to sanitize input.
 - [x] Always use placeholders in custom SQL queries (<tt>?</tt> or <tt>:named</tt>).
-```
-Not used.
-```
+
+> Not used.
+
 - [x] Always check for the <tt>sesskey</tt> before taking an action on submitted data.
-```
-No submittable data so far.
-```
+
+> No submittable data so far.
+
 - [ ] Check for <tt>require_login()</tt>.
-```
-Present in view.php, but needs to be moved after setting up PAGE->url.
-[moodle-mod_jupyter/view.php at 25a8e047a8b5aab89e08161f926ffe84e31c85a2 · forschungsprojekte-II-ws2223/moodle-mod_jupyter](https://github.com/forschungsprojekte-II-ws2223/moodle-mod_jupyter/blob/25a8e047a8b5aab89e08161f926ffe84e31c85a2/view.php#L50)
-```
+
+> Present in view.php, but needs to be moved after setting up PAGE->url.
+> [moodle-mod_jupyter/view.php at 25a8e047a8b5aab89e08161f926ffe84e31c85a2 · forschungsprojekte-II-ws2223/moodle-mod_jupyter](https://github.com/forschungsprojekte-II-ws2223/moodle-mod_jupyter/blob/25a8e047a8b5aab89e08161f926ffe84e31c85a2/view.php#L50)
+
 - [ ] Always check that the user has appropriate capabilities before displaying the widgets ''and'' before taking the actual action.
-```
-No widgets used, but we also don’t check capabilities before showing the plugin page. Not completly sure what “taking the actual action.“ means though.
-```
-- [x] Avoid using malicious functions like <tt>call_user_func()</tt>, <tt>eval()</tt>, <tt>unserialize()</tt> and so on, especially when they would be called with user-supplied data.[^1]
-[^1]: None used.
+
+> No widgets used, but we also don’t check capabilities before showing the plugin page. Not completly sure what “taking the actual action.“ means though.
+
+- [x] Avoid using malicious functions like <tt>call_user_func()</tt>, <tt>eval()</tt>, <tt>unserialize()</tt> and so on, especially when they would be called with user-supplied data.
+> None used.
