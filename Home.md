@@ -177,7 +177,5 @@ Present in view.php, but needs to be moved after setting up PAGE->url.
 ```
 No widgets used, but we also don’t check capabilities before showing the plugin page. Not completly sure what “taking the actual action.“ means though.
 ```
-- [x] Avoid using malicious functions like <tt>call_user_func()</tt>, <tt>eval()</tt>, <tt>unserialize()</tt> and so on, especially when they would be called with user-supplied data.
-```
-None used.
-```
+- [x] Avoid using malicious functions like <tt>call_user_func()</tt>, <tt>eval()</tt>, <tt>unserialize()</tt> and so on, especially when they would be called with user-supplied data.[^1]
+[^1]: None used.
