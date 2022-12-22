@@ -136,11 +136,11 @@ Before approaching the [Moodle plugins directory](https://moodle.org/plugins) an
 
 - [ ] This helps to avoid <tt>$CFG</tt> bloat and potential collisions.
 - [ ] Use <tt>get_config()</tt> to pull the settings data out of the <tt>config_plugins</tt> table.
-- [x] In the file <tt>settings.php</tt>, the setting names are supposed to be <tt>plugintype_pluginname/settingname</tt> (note the slash) and not <tt>plugintype_pluginname_settingname</tt> or even just <tt>settingname</tt>.
-- [x] If you eventually need to change the settings yourself, use <tt>set_config()</tt>.
 
 > Same as above, just the explanation.
-> If you eventually need to change the settings yourself, use set_config().
+
+- [x] In the file <tt>settings.php</tt>, the setting names are supposed to be <tt>plugintype_pluginname/settingname</tt> (note the slash) and not <tt>plugintype_pluginname_settingname</tt> or even just <tt>settingname</tt>.
+- [x] If you eventually need to change the settings yourself, use <tt>set_config()</tt>.
 
 
 
